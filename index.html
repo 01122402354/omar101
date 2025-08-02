@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Floki | برجر مصري عالمي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"> اهو هاتو زي ماهو و ضيفهم  
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      padding: 0;
+      margin: 0;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #fff8f0;
+      color: #2c2c2c;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(90deg, #612323, #7d0606);
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      font-weight: 400;
+    }
+
+    .hero {
+      background: url('../img/FLOKI\ 2.jpg') center/cover no-repeat;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 4px #000;
+      position: relative;
+    }
+
+    .hero h2 {
+      font-size: 2.2rem;
+      background-color: rgba(0, 0, 0, 0.4);
+      padding: 10px 20px;
+      border-radius: 15px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 50px 20px;
+    }
+
+    .menu-item {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .menu-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .info {
+      padding: 20px;
+    }
+
+    .info h3 {
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+      color: #d62828;
+    }
+
+    .info p {
+      font-size: 1rem;
+      margin-bottom: 5px;
+    }
+
+    .whatsapp {
+      display: flex;
+      justify-content: center;
+      padding: 40px 0;
+    }
+
+    .whatsapp a {
+      background-color: #25d366;
+      color: white;
+      padding: 15px 35px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: bold;
+      transition: 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .whatsapp a:hover {
+      background-color: #1ebe5d;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #f2f2f2;
+      color: #666;
+      text-align: center;
+      padding: 20px;
+      font-size: 1rem;
+      border-top: 1px solid #ddd;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Floki BURGER 🍔</h1>
+    <p>نكهة مصرية بجودة عالمية 🌍 | أول قطمة هتغير كل حاجة! 🔥</p>
+  </header>
+
+  <div class="hero">
+    <h2>حكاية طعم تبدأ من هنا 🍔</h2>
+  </div>
+
+  <section class="menu">
+  <div class="menu-item">
+    <img src="../img/515440364_620254234451742_2110544684643675273_n.jpg" alt="كلاسيك برجر">
+    <div class="info">
+      <h3>كلاسيك برجر</h3>
+      <p>برجر لحم بقري 100% مع جبنة شيدر وصوص BURGERITO المميز</p>
+      <p><strong>السعر:</strong> 85 جنيه</p>
+      <a href="https://wa.me/201050402834?text=مرحبًا، عايز أطلب وجبة: كلاسيك برجر" target="_blank" style="display:inline-block;margin-top:10px;background-color:#25d366;color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-weight:bold;">اطلب على واتساب</a>
+    </div>
+  </div>
+
+  <div class="menu-item">
+    <img src="../img/images.jpeg" alt="تشكن سبايسي">
+    <div class="info">
+      <h3>تشكن سبايسي</h3>
+      <p>صدور فراخ مشوية مع صوص سبايسي وجبنة موتزاريل + أرز بسملتي + سلطه + طحينه</p>
+      <p><strong>السعر:</strong> 75 جنيه</p>
+      <a href="https://wa.me/201050402834?text=مرحبًا، عايز أطلب وجبة: تشكن سبايسي" target="_blank" style="display:inline-block;margin-top:10px;background-color:#25d366;color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-weight:bold;">اطلب على واتساب</a>
+    </div>
+  </div>
+
+  <div class="menu-item">
+    <img src="../img/images (1).jpeg" alt="فراخ جريل">
+    <div class="info">
+      <h3>فراخ على الفحم</h3>
+      <p>قطعتين فراخ على الفحم مع صوص الجبنة وبعض الإضافات</p>
+      <p><strong>السعر:</strong> 110 جنيه</p>
+      <a href="https://wa.me/201050402834?text=مرحبًا، عايز أطلب وجبة: فراخ على الفحم" target="_blank" style="display:inline-block;margin-top:10px;background-color:#25d366;color:white;padding:10px 20px;border-radius:30px;text-decoration:none;font-weight:bold;">اطلب على واتساب</a>
+    </div>
+  </div>
+</section>
+
+
+<section style="text-align: center; padding: 50px 20px;">
+  <h2 style="font-size: 2rem; color: #d62828; margin-bottom: 25px;">📋 المنيو الكامل</h2>
+  <p style="font-size: 1.1rem; margin-bottom: 30px;">اضغط على المنيو لتكبيره 👇</p>
+  
+  <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
+    <img src="../img/menio 2.jpg" alt="منيو صفحة 1" class="menu-thumb" />
+    <img src="../img/menio 1.jpg" alt="منيو صفحة 2" class="menu-thumb" />
+  </div>
+
+  <div style="margin-top: 30px;">
+    <a href="https://wa.me/201050402834?text=مرحبًا، شفت المنيو وعايز أطلب..." target="_blank"
+       style="background-color: #25d366; color: white; padding: 14px 30px; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 1.1rem;">
+      اطلب من المنيو على واتساب
+    </a>
+  </div>
+</section>
+
+<!-- صندوق العرض الكبير (Lightbox) -->
+<div id="lightbox" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.8); justify-content:center; align-items:center; z-index:1000;">
+  <img id="lightbox-img" src="" alt="عرض المنيو" style="max-width:90vw; max-height:90vh; border-radius: 10px; box-shadow: 0 0 15px rgba(0,0,0,0.4);" />
+</div>
+
+
+
+
+
+  <div class="whatsapp">
+    <a href="https://wa.me/201050402834" target="_blank">اطلب عبر واتساب الآن</a>
+  </div>
+
+  <footer>
+  <p>📍 مدينة بدر - أمام الجامعة الروسية - مول العلا</p>
+  <p>تصميم وبرمجة: Omar Meky | صفحات احترافية تبدأ من 200 جنيه 💻✨</p>
+</footer>
+
+</body>
+</html>
